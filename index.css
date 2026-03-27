@@ -1,0 +1,401 @@
+* {
+    box-sizing: border-box;
+    font-family: 'poppins-semibold', 'poppins', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+.header-column{
+    height: 86px;
+}
+
+.header-left-content{
+    width: 258px !important;
+    height: 86px;
+    background-color: rgb(230, 239, 255);
+}
+
+.logo-name{
+    font-size: 24px;
+    font-family: poppins-extrabold, poppins, sans-serif;
+    letter-spacing: 0.35em;
+    font-weight: lighter;
+    color: rgb(69, 70, 89);
+}
+
+.slider-container{
+    width: 40px;
+    height: 31px;
+}
+
+
+.free-trial{
+    display: flex;
+    width: 150px;
+    height: 41px;
+    background-color: rgb(255, 172, 154);
+    color: rgb(69, 70, 89);
+    border-radius: 20px;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.free-trial:hover{
+   background-color: rgb(69, 70, 89);
+   color: #ffffff;
+}
+
+.body-head {
+    height: 716px;
+}
+
+.frame {
+    background-image: url("https://static.wixstatic.com/media/c837a6_0c56032794d942e1bc681b75ff613a63~mv2.jpg/v1/fill/w_1134,h_716,al_bl,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_0c56032794d942e1bc681b75ff613a63~mv2.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+}
+
+.frame svg{
+    position: absolute;
+    top: 13%;
+    left: 31%;
+    z-index: 1;
+}
+
+.frame img{
+    position: absolute;
+    top: 20%;
+    left: 35%;
+    z-index: 2;
+}
+
+.body-head-content{
+    color: rgb(69, 70, 89);
+}
+
+.body-head-content button {
+    width: 179px;
+    height: 46px;
+    background-color: rgb(69, 70, 89);
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 16px;
+    border: none;
+    text-decoration: none;
+}
+
+.body-head-content button:hover {
+    background-color: rgb(255, 172, 154);
+}
+
+.body-head-bottom{
+    height: 79px;
+}
+
+.body-head-bottom.right{
+    background-color: rgb(230, 239, 255);
+}
+
+.body-experience{
+    background-image: url("https://static.wixstatic.com/media/84770f_55ff847055214840ba54a966ab136884~mv2.jpg/v1/fill/w_1890,h_1020,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/84770f_55ff847055214840ba54a966ab136884~mv2.jpg");
+    height: 1020px;
+}
+
+.body-experience-top {
+    height: 300px;
+}
+
+.body-experience-bottom {
+    height: 657px;
+}
+
+.title {
+    font-weight: bold;
+    line-height: 1.2em;
+    font-family: poppins-semibold, poppins, sans-serif; 
+    font-size: 62px;
+}
+
+.title-secondary{
+    line-height: 28px; 
+    font-size: 20px;
+    font-weight: lighter;
+    color: rgb(69, 70, 89);
+}
+
+.body-experience-bottom-container{
+    height: 657px;
+}
+
+.body-experience-bottom-container img{
+    width: 302px;
+    height: 296px;
+}
+
+.body-experience-bottom-container h3{
+    width: 217px;
+    margin-top: 30px;
+    height: 48px;
+    font-size: 20px;
+    color: rgb(69, 70, 89);
+    font-weight: bold;
+}
+
+.body-experience-bottom-container p{
+    width: 248px;
+    height: 127px;
+    color: rgb(69, 70, 89);
+    font-weight: lighter;
+}
+
+.frame-meditate{
+    background-image: url("https://static.wixstatic.com/media/84770f_264c86b083454a77bbf323c98a728e1e~mv2.jpg/v1/fill/w_930,h_762,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/84770f_264c86b083454a77bbf323c98a728e1e~mv2.jpg");
+}
+
+.body-meditate{
+    height: 762px;
+    z-index: 1;
+}
+
+.frame-meditate svg{
+    position: absolute;
+    top: 13%;
+    left: 31%;
+    z-index: 1;
+}
+
+.frame-meditate img {
+    position: absolute;
+    top: 15%;
+    right: 28%;
+    z-index: 2;
+}
+
+.body-plans{
+    height: 695px;
+}
+
+.frame-plans{
+    background-image: url("https://static.wixstatic.com/media/84770f_4ce383441e8f47588a403fe461def56e~mv2.jpg/v1/fill/w_1451,h_695,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/84770f_4ce383441e8f47588a403fe461def56e~mv2.jpg")
+}
+
+.plan-container{
+    background-color: rgb(69, 70, 89);
+    width: 273px;
+    height: 416px;
+}
+
+.body-plan-container{
+    z-index: 2;
+    top: -70px;
+    position: relative;   
+}
+
+.plan-container p{
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 20px;
+    margin: 0px;
+}
+
+.plan-container span{
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: lighter;
+}
+
+
+.plan-selection-line{
+    height: 2px;
+    width: 214px;
+    margin: 15px;
+    background-color: #ffffff;
+    opacity: 0.3;
+}
+
+.plan-container button{
+    background-color: rgb(69, 70, 89);
+    width: 137px;
+    height: 40px;
+    border-radius: 25px;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.plan-container button:hover{
+    background-color: #ffffff;
+    width: 137px;
+    height: 40px;
+    border-radius: 25px;
+    color: rgb(69, 70, 89);
+    border: 2px solid #ffffff;
+}
+
+/* =========================================
+   Responsive adjustments
+   Keep the same layout and style, just adapt
+   for smaller viewports
+   ========================================= */
+
+/* Universal responsive fixes */
+img, .frame img, .frame-meditate img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1199px) {
+    .header-left-content {
+        width: auto !important;
+        padding: 0 10px;
+    }
+
+    .header-column {
+        height: auto;
+    }
+
+    .free-trial {
+        width: 140px;
+    }
+
+    .body-head {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .body-head-content {
+        width: 100% !important;
+        padding: 0 20px;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .frame {
+        padding: 20px;
+    }
+
+    .frame svg{
+        left: 100px;
+        top: 150px;
+        max-width: 100%;
+        position: relative;
+    }
+
+    .frame img{
+        left: 150px;
+        bottom: 320px;
+        max-width: 100%;
+        position: relative;
+    }
+
+    .frame-meditate svg{
+        left: 150px;
+        max-width: 100%;
+        position: relative;
+    } 
+
+    .frame-meditate img {
+        right: 180px;
+        max-width: 100%;
+        position: relative;
+    }
+
+    .body-experience {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .body-experience-bottom {
+        height: auto;
+    }
+
+    .body-experience-bottom-container {
+        height: auto;
+        margin-bottom: 30px;
+    }
+
+    .body-experience-bottom-container img {
+        width: 100%;
+        max-width: 302px;
+        height: auto;
+    }
+
+    .body-meditate, .frame-meditate {
+        height: auto;
+        min-height: 450px;
+    }
+
+    .body-plans {
+        height: auto;
+        min-height: 500px;
+        padding: 40px 0;
+    }
+
+    .body-plan-container {
+        top: 0;
+        padding: 20px 0;
+    }
+
+    .plan-container {
+        width: 90%;
+        max-width: 273px;
+        height: auto;
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .header-right-content {
+        gap: 10px !important;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .body-head-content {
+        width: 100% !important;
+        padding: 0 15px;
+        gap: 20px;
+    }
+
+    .title {
+        font-size: 42px;
+    }
+
+    .title-secondary {
+        font-size: 18px;
+        line-height: 1.4em;
+    }
+
+    .frame, .frame-meditate {
+        padding: 15px;
+        min-height: 300px;
+    }
+
+    .free-trial {
+        width: 120px;
+        height: 38px;
+        font-size: 14px;
+    }
+
+    .body-head-content button {
+        width: 160px;
+        height: 42px;
+        font-size: 14px;
+    }
+
+    .plan-container {
+        width: 100%;
+        max-width: 390px;
+        margin: 0 auto;
+        gap: 40px;
+    }
+
+    .body-plan-container {
+        flex-direction: column;
+    }
+
+    .body-plans, .body-experience, .body-meditate, .body-head {
+        min-height: auto;
+    }
+}
